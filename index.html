@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merve | Software Developer Portfolio</title>
+    <meta name="description" content="Merve - Yazılım Geliştirici Kişisel Portfolyosu. Modern web teknolojileri, projeler ve çalışma yaklaşımı.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="fade-in-load">
+    <!-- Scroll Progress Bar at the top of screen -->
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+
+    <!-- Ambient Background Elements -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="site-header">
+        <div class="nav-container container">
+            <a href="#hero" class="logo">Merve Daşçi</a>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Ana Menü">
+                <ul>
+                    <li><a href="#hero" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="#about" class="nav-link">Hakkımda</a></li>
+                    <li><a href="#skills" class="nav-link">Yetenekler</a></li>
+                    <li><a href="#projects" class="nav-link">Projeler</a></li>
+                    <li><a href="#contact" class="nav-link btn btn-nav">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section section-padding">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Merhaba, ben</span>
+                    <h1 class="hero-title">Merve Daşçi</h1>
+                    <h2 class="hero-profession text-gradient">Frontend Developer & Full-Stack Developer</h2>
+                    <p class="hero-description">
+                        Modern, kullanıcı odaklı ve işlevsel web uygulamaları geliştiriyorum. React, Redux ve güncel frontend teknolojileriyle ölçeklenebilir arayüzler oluştururken; Java, Spring Boot ve SQL ile full-stack projeler üzerinde çalışıyorum.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">Projelerimi İncele</a>
+                        <a href="#contact" class="btn btn-outline">İletişime Geç</a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="hero-socials">
+                        <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="mailto:mervedscc97@gmail.com" class="social-link" aria-label="E-posta gönder">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H4.5a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                            </svg>
+                            <span>mervedscc97@gmail.com</span>
+                        </a>
+                        <a href="tel:+905374417426" class="social-link social-phone" aria-label="Telefon et">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.035 12.035 0 0 1-7.108-7.108c-.155-.44.011-.927.387-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                            </svg>
+                            <span>0537 441 74 26</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-glow glow-subtle"></div>
+                    <div class="visual-card-wrapper">
+                        <!-- Code Editor Decorative Card -->
+                        <div class="visual-card">
+                            <div class="visual-header">
+                                <div class="window-controls">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="window-title">Developer.jsx</div>
+                            </div>
+                            <div class="visual-body">
+                                <pre><code><span class="code-keyword">import</span> React, { useState } <span class="code-keyword">from</span> <span class="code-string">'react'</span>;
+<span class="code-keyword">import</span> { useSelector } <span class="code-keyword">from</span> <span class="code-string">'react-redux'</span>;
+
+<span class="code-keyword">export default function</span> <span class="code-def">MerveDasci</span>() {
+  <span class="code-keyword">const</span> [isCoding, setIsCoding] = useState(<span class="code-keyword">true</span>);
+  <span class="code-keyword">const</span> stack = useSelector(state => state.skills);
+  
+  <span class="code-keyword">return</span> (
+    &lt;<span class="code-tag">div</span> <span class="code-attr">className</span>=<span class="code-string">"developer-profile"</span>&gt;
+      &lt;<span class="code-tag">h1</span>&gt;Merve Daşçi&lt;/<span class="code-tag">h1</span>&gt;
+      &lt;<span class="code-tag">p</span>&gt;Frontend &amp; Full-Stack Developer&lt;/<span class="code-tag">p</span>&gt;
+    &lt;/<span class="code-tag">div</span>&gt;
+  );
+}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Tech Tags -->
+                        <div class="tech-chips">
+                            <span class="chip chip-1">React</span>
+                            <span class="chip chip-2">Redux</span>
+                            <span class="chip chip-3">JavaScript</span>
+                            <span class="chip chip-4">Spring Boot</span>
+                            <span class="chip chip-5">SQL</span>
+                        </div>
+
+                        <!-- Decorative Drifting Elements -->
+                        <div class="decor-element decor-1"></div>
+                        <div class="decor-element decor-2"></div>
+                    </div>
+                </        <!-- About Section (Hakkımda) -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-desc">Beni daha yakından tanıyın</span>
+                    <h2 class="section-title">Hakkımda</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info card">
+                        <h3>Merve Daşçi</h3>
+                        <p>
+                            Kullanıcı deneyimini ön planda tutan, modern ve işlevsel web uygulamaları geliştirmeye odaklanıyorum. Özellikle React, Redux, JavaScript ve Tailwind CSS kullanarak responsive ve sürdürülebilir arayüzler oluşturuyorum.
+                        </p>
+                        <p>
+                            Frontend geliştirme ağırlıklı çalışmakla birlikte Java, Spring Boot ve SQL teknolojilerini kullanarak full-stack projeler de geliştiriyorum. Projelerimde yalnızca görsel tasarıma değil; kod düzenine, bileşen yapısına, kullanıcı akışlarına ve farklı ekran boyutlarında sorunsuz çalışmasına da önem veriyorum.
+                        </p>
+                        <p>
+                            Yeni teknolojileri öğrenmeye, ekip çalışmasına ve ortaya çıkan problemler için uygulanabilir çözümler üretmeye istekliyim. Geliştirdiğim projelerle teknik yetkinliklerimi sürekli olarak ileri taşımayı hedefliyorum.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <!-- Card 1 -->
+                        <div class="highlight-item card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25" />
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Frontend Odaklı</h4>
+                                <p>Modern, responsive ve kullanıcı dostu arayüzler.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="highlight-item card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 0 1-3-3V7.5a3 3 0 0 1 3-3h13.5a3 3 0 0 1 3 3v3.75a3 3 0 0 1-3 3M5.25 14.25a3 3 0 0 0-3 3v3.75a3 3 0 0 0 3 3h13.5a3 3 0 0 0 3-3V17.25a3 3 0 0 0-3-3M6.75 7.5h.008v.008H6.75V7.5Zm0 9.75h.008v.008H6.75v-.008Zm10.5-9.75h.008v.008h-.008V7.5Zm0 9.75h.008v.008h-.008v-.008Z" />
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Full-Stack Deneyimi</h4>
+                                <p>Frontend ve backend teknolojilerini bir araya getiren projeler.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="highlight-item card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v3.85c0 1.1-.9 2-2 2H5.75c-1.1 0-2-.9-2-2v-3.85m16.5 0c-.8-1.5-2.5-2.5-4.5-2.5H8.25c-2 0-3.7 1-4.5 2.5m16.5 0v-4.65c0-1.1-.9-2-2-2H5.75c-1.1 0-2 .9-2 2v4.65m12-9.65a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Proje Odaklı</h4>
+                                <p>Gerçek kullanım senaryolarına göre geliştirilen uygulamalar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section (Teknik Yetkinlikler) -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-desc">Projelerimde kullandığım temel teknolojiler ve geliştirme araçları.</span>
+                    <h2 class="section-title">Teknik Yetkinlikler</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skills-category card">
+                        <div class="category-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="category-icon" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" />
+                            </svg>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge">HTML5</span>
+                            <span class="skill-badge">CSS3</span>
+                            <span class="skill-badge">JavaScript ES6+</span>
+                            <span class="skill-badge">React</span>
+                            <span class="skill-badge">Redux Toolkit</span>
+                            <span class="skill-badge">Tailwind CSS</span>
+                            <span class="skill-badge">Responsive Web Design</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-category card">
+                        <div class="category-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="category-icon" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 0 1-3-3V7.5a3 3 0 0 1 3-3h13.5a3 3 0 0 1 3 3v3.75a3 3 0 0 1-3 3M5.25 14.25a3 3 0 0 0-3 3v3.75a3 3 0 0 0 3 3h13.5a3 3 0 0 0 3-3V17.25a3 3 0 0 0-3-3M6.75 7.5h.008v.008H6.75V7.5Zm0 9.75h.008v.008H6.75v-.008Zm10.5-9.75h.008v.008h-.008V7.5Zm0 9.75h.008v.008h-.008v-.008Z" />
+                            </svg>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge">Java</span>
+                            <span class="skill-badge">Spring Boot</span>
+                            <span class="skill-badge">REST API</span>
+                        </div>
+                    </div>
+
+                    <!-- Veritabanı -->
+                    <div class="skills-category card">
+                        <div class="category-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="category-icon" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V10.125m16.5 0v3.75m-16.5-3.75v3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125v-3.75" />
+                            </svg>
+                            <h3>Veritabanı</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge">SQL</span>
+                            <span class="skill-badge">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Araçlar ve Çalışma Ortamı -->
+                    <div class="skills-category card">
+                        <div class="category-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="category-icon" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.68-.3-1.43-.49-2.24-.58a17.9 17.9 0 0 0-5.07.49 1.186 1.186 0 0 0-.74.96c-.36 2.44-.12 4.96.74 7.24a1.183 1.183 0 0 0 1.09.77c1.76-.02 3.49-.3 5.17-.81a1.187 1.187 0 0 0 .81-1.09c.12-1.25.13-2.5.01-3.74a11.95 11.95 0 0 1-1.74-2.84ZM10.34 15.84c.61-.27 1.28-.42 1.98-.44m-1.98.44a11.95 11.95 0 0 0-1.74-2.84c-.67-.84-1.24-1.76-1.7-2.73m1.7 2.73a17.9 17.9 0 0 1-5.07-.49 1.186 1.186 0 0 1-.74-.96c-.36-2.44-.12-4.96.74-7.24a1.183 1.183 0 0 1 1.09-.77c1.76.02 3.49.3 5.17.81a1.187 1.187 0 0 1 .81 1.09c.12 1.25.13 2.5.01 3.74a11.95 11.95 0 0 0-1.74 2.84Zm0 0c.61-.27 1.28-.42 1.98-.44m0 0c.68-.3 1.43-.49 2.24-.58a17.9 17.9 0 0 1 5.07.49c.56.09.96.55.96 1.11v.1c0 2.44-.24 4.88-.74 7.24a1.183 1.183 0 0 1-1.09.77c-1.76-.02-3.49-.3-5.17-.81a1.187 1.187 0 0 1-.81-1.09c-.12-1.25-.13-2.5-.01-3.74a11.95 11.95 0 0 0 1.74-2.84Zm0 0c-.61.27-1.28.42-1.98.44m0-4.44a11.95 11.95 0 0 1 1.74-2.84c.67-.84 1.24-1.76 1.7-2.73m-1.7 2.73a17.9 17.9 0 0 0-5.07-.49 1.186 1.186 0 0 0-.74-.96c-.36-2.44-.12-4.96.74-7.24a1.183 1.183 0 0 0 1.09-.77c1.76.02 3.49.3 5.17.81a1.187 1.187 0 0 0 .81 1.09c.12 1.25.13 2.5.01 3.74a11.95 11.95 0 0 1-1.74 2.84Z" />
+                            </svg>
+                            <h3>Araçlar ve Ortam</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge">Git</span>
+                            <span class="skill-badge">GitHub</span>
+                            <span class="skill-badge">Vite</span>
+                            <span class="skill-badge">npm</span>
+                            <span class="skill-badge">VS Code</span>
+                            <span class="skill-badge">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Projeler) -->
+        <!-- Projects Section (Projeler) -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-desc">Geliştirdiğim projelerden öne çıkan çalışmalar.</span>
+                    <h2 class="section-title">Projeler</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: E-Commerce Platform -->
+                    <article class="project-card card">
+                        <div class="project-image">
+                            <div class="image-placeholder ecommerce-bg">
+                                <i data-lucide="shopping-cart" class="placeholder-icon"></i>
+                                <span>Görsel Hazırlanıyor</span>
+                            </div>
+                            <span class="project-status completed"><i data-lucide="check-circle-2"></i> Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Modern kullanıcı deneyimine sahip responsive e-ticaret uygulaması. Ürün listeleme, kategori filtreleme, sepet yönetimi ve kullanıcı dostu alışveriş akışları içerir.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag"><i data-lucide="cpu" class="tech-icon"></i>React</span>
+                                <span class="tech-tag"><i data-lucide="layers" class="tech-icon"></i>Redux Toolkit</span>
+                                <span class="tech-tag"><i data-lucide="code-2" class="tech-icon"></i>JavaScript</span>
+                                <span class="tech-tag"><i data-lucide="palette" class="tech-icon"></i>Tailwind CSS</span>
+                                <span class="tech-tag"><i data-lucide="zap" class="tech-icon"></i>Vite</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub kodları"><i data-lucide="github"></i>GitHub</a>
+                                <a href="#" class="project-link disabled" aria-label="Canlı demo (yakında)"><i data-lucide="external-link"></i>Coming Soon</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: KlinikAI -->
+                    <article class="project-card card">
+                        <div class="project-image">
+                            <div class="image-placeholder klinik-bg">
+                                <i data-lucide="activity" class="placeholder-icon"></i>
+                                <span>Görsel Hazırlanıyor</span>
+                            </div>
+                            <span class="project-status completed"><i data-lucide="check-circle-2"></i> Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>KlinikAI</h3>
+                            <p>Hasta ve doktor yönetimini kolaylaştıran full-stack klinik otomasyon sistemi. Kimlik doğrulama, hasta kayıtları ve REST API tabanlı backend yapısı içerir.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag"><i data-lucide="cpu" class="tech-icon"></i>React</span>
+                                <span class="tech-tag"><i data-lucide="terminal" class="tech-icon"></i>Java</span>
+                                <span class="tech-tag"><i data-lucide="server" class="tech-icon"></i>Spring Boot</span>
+                                <span class="tech-tag"><i data-lucide="database" class="tech-icon"></i>MySQL</span>
+                                <span class="tech-tag"><i data-lucide="link" class="tech-icon"></i>REST API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub kodları"><i data-lucide="github"></i>GitHub</a>
+                                <a href="#" class="project-link disabled" aria-label="Canlı demo (yakında)"><i data-lucide="external-link"></i>Coming Soon</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Event AI Photo Finder -->
+                    <article class="project-card card">
+                        <div class="project-image">
+                            <div class="image-placeholder event-bg">
+                                <i data-lucide="image" class="placeholder-icon"></i>
+                                <span>Görsel Hazırlanıyor</span>
+                            </div>
+                            <span class="project-status completed"><i data-lucide="check-circle-2"></i> Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Event AI Photo Finder</h3>
+                            <p>Yapay zeka destekli etkinlik fotoğraf eşleştirme platformu. QR doğrulama, selfie doğrulama, mobil uyumlu kullanıcı akışı ve fotoğraf eşleştirme deneyimi sunar.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag"><i data-lucide="cpu" class="tech-icon"></i>React</span>
+                                <span class="tech-tag"><i data-lucide="layers" class="tech-icon"></i>Redux Toolkit</span>
+                                <span class="tech-tag"><i data-lucide="code-2" class="tech-icon"></i>JavaScript</span>
+                                <span class="tech-tag"><i data-lucide="palette" class="tech-icon"></i>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub kodları"><i data-lucide="github"></i>GitHub</a>
+                                <a href="#" class="project-link disabled" aria-label="Canlı demo (yakında)"><i data-lucide="external-link"></i>Coming Soon</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Smart Home Automation -->
+                    <article class="project-card card">
+                        <div class="project-image">
+                            <div class="image-placeholder home-bg">
+                                <i data-lucide="home" class="placeholder-icon"></i>
+                                <span>Görsel Hazırlanıyor</span>
+                            </div>
+                            <span class="project-status completed"><i data-lucide="check-circle-2"></i> Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Smart Home Automation</h3>
+                            <p>Akıllı ev cihazlarının merkezi olarak kontrol edilmesini sağlayan kullanıcı dostu otomasyon arayüzü. Gerçek zamanlı durum yönetimi ve responsive kontrol panelleri içerir.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag"><i data-lucide="cpu" class="tech-icon"></i>React</span>
+                                <span class="tech-tag"><i data-lucide="layers" class="tech-icon"></i>Redux</span>
+                                <span class="tech-tag"><i data-lucide="code-2" class="tech-icon"></i>JavaScript</span>
+                                <span class="tech-tag"><i data-lucide="palette" class="tech-icon"></i>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub kodları"><i data-lucide="github"></i>GitHub</a>
+                                <a href="#" class="project-link disabled" aria-label="Canlı demo (yakında)"><i data-lucide="external-link"></i>Coming Soon</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Online Education Platform -->
+                    <article class="project-card card">
+                        <div class="project-image">
+                            <div class="image-placeholder education-bg">
+                                <i data-lucide="book-open" class="placeholder-icon"></i>
+                                <span>Görsel Hazırlanıyor</span>
+                            </div>
+                            <span class="project-status completed"><i data-lucide="check-circle-2"></i> Completed</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Online Education Platform</h3>
+                            <p>Eğitmen ve öğrenciler için geliştirilen online eğitim platformu. Ders listeleme, kurs detayları ve modern kullanıcı deneyimi sunar.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag"><i data-lucide="cpu" class="tech-icon"></i>React</span>
+                                <span class="tech-tag"><i data-lucide="layers" class="tech-icon"></i>Redux</span>
+                                <span class="tech-tag"><i data-lucide="code-2" class="tech-icon"></i>JavaScript</span>
+                                <span class="tech-tag"><i data-lucide="palette" class="tech-icon"></i>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub kodları"><i data-lucide="github"></i>GitHub</a>
+                                <a href="#" class="project-link disabled" aria-label="Canlı demo (yakında)"><i data-lucide="external-link"></i>Coming Soon</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Yakında Yeni Projeler Footer -->
+                <div class="projects-footer card">
+                    <i data-lucide="sparkles" class="footer-sparkle-icon"></i>
+                    <span>Yakında Yeni Projeler...</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Philosophy Section (Çalışma Yaklaşımım) -->
+        <section id="approach" class="approach-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Çalışma Yaklaşımım</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="approach-grid">
+                    <!-- Step 1 -->
+                    <div class="approach-card card">
+                        <div class="approach-number">01</div>
+                        <h3>Planlama & Araştırma</h3>
+                        <p>Herhangi bir kod satırı yazmadan önce, hedefleri belirler ve gereksinimleri derinlemesine analiz ederim.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="approach-card card">
+                        <div class="approach-number">02</div>
+                        <h3>Temiz Tasarım & Kod</h3>
+                        <p>Hafif, sürdürülebilir, okuması kolay kod tabanları oluşturmeye önem veririm.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="approach-card card">
+                        <div class="approach-number">03</div>
+                        <h3>Test & Optimizasyon</h3>
+                        <p>Uygulamanın performansını denetler, tarayıcı uyumluluklarını ve hız optimizasyonunu sağlarım.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="approach-card card">
+                        <div class="approach-number">04</div>
+                        <h3>Sürekli İletişim</h3>
+                        <p>Projelerin başarısı için düzenli güncellemeler ve açık geri bildirim süreçleri yürütürüm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (İletişim) -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-desc">Yeni projeler, iş birlikleri veya sadece merhaba demek için bana ulaşabilirsiniz.</span>
+                    <h2 class="section-title">İletişim</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info card">
+                        <h3>İletişim Bilgileri</h3>
+                        <p>Aşağıdaki kanallar üzerinden bana doğrudan ulaşabilir ya da sağdaki formu kullanarak mesaj gönderebilirsiniz.</p>
+                        
+                        <div class="info-list">
+                            <!-- Card: Name -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Ad Soyad</span>
+                                    <span class="info-val">Merve Daşçi</span>
+                                </div>
+                            </div>
+                            <!-- Card: Email -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">E-posta</span>
+                                    <a href="mailto:mervedscc97@gmail.com" class="info-val">mervedscc97@gmail.com</a>
+                                </div>
+                            </div>
+                            <!-- Card: Phone -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Telefon</span>
+                                    <a href="tel:+905374417426" class="info-val">0537 441 74 26</a>
+                                </div>
+                            </div>
+                            <!-- Card: GitHub -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i data-lucide="github"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">GitHub</span>
+                                    <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" class="info-val">github.com/merve-dasci</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper card">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Ad Soyad</label>
+                                <input type="text" id="name" name="name" required placeholder="Adınızı ve soyadınızı girin">
+                                <span class="error-msg" id="name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-posta Adresi</label>
+                                <input type="email" id="email" name="email" required placeholder="E-posta adresinizi girin">
+                                <span class="error-msg" id="email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Konu</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Mesajınızın konusunu girin">
+                                <span class="error-msg" id="subject-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mesajınız</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Mesajınızı buraya yazın..."></textarea>
+                                <span class="error-msg" id="message-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Mesaj Gönder</button>
+                            <div class="form-feedback" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid-container">
+            <div class="footer-brand">
+                <h3>Merve Daşçi</h3>
+                <p>Frontend Developer &amp; Full-Stack Developer</p>
+            </div>
+            
+            <nav class="footer-nav" aria-label="Footer Navigasyonu">
+                <ul>
+                    <li><a href="#hero">Ana Sayfa</a></li>
+                    <li><a href="#about">Hakkımda</a></li>
+                    <li><a href="#skills">Yetenekler</a></li>
+                    <li><a href="#projects">Projeler</a></li>
+                    <li><a href="#contact">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-socials">
+                <a href="https://github.com/merve-dasci" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="mailto:mervedscc97@gmail.com" aria-label="E-posta"><i data-lucide="mail"></i></a>
+                <a href="tel:+905374417426" aria-label="Telefon"><i data-lucide="phone"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-thanks">
+            <span class="thanks-text">Ziyaretiniz için teşekkürler! <i data-lucide="heart" class="thanks-heart"></i></span>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Merve Daşçi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Yukarı Git">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
